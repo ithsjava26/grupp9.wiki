@@ -1,23 +1,29 @@
-Fångdjupet - Game Design
+# Fångdjupet - Game Design
 
-Spelet går ut på att man styr en hjälte som ska fighta sig fram till bossen. Besegrar hjälten bossen så är spelet över.
-Dör hjälten så är det också game over, börja om från början.
-Varje runda börjas med "base kit" så inga val kan göras i starten.
+The player controls a hero who fights their way through a series of enemies to reach the boss. If the hero defeats the boss, the game is won and over.
+If the hero dies, it is also game over and the player starts again from the beginning.
+Every run starts with a "base kit", so no choices can be made at the start.
 
-Användaren kan välja "path" mellan fights som ska ge illusionen av att man har ett val.
-Path 1/2 kan vara samma.
+## Paths
 
-Variation i monster beroende på vilken "stage" du är på. t.ex. på stage 1 kan du fighta antingen "Rat" eller "slime".
-stage 2 svårare monster etc..
+Between fights the player can choose a "path". This only gives the illusion of choice, so path 1 and path 2 can be the same.
 
-Vad är målet i spelet: besegra ett antal fiender, nå ett djup, eller en boss?
-Det finns ett slutmål, besegra en boss. Game over.
-t.ex. 5 enemies med stegrande svårhetsgrad och sedan boss.
+## Enemies and stages
 
-Hur ser en runda ut:
-Pokemon aktigt, man väljer sin typ av attack alternativt typ "använd potion" eller "byt vapen" istället.
-Speed avgör vem som attackerar först.
+Enemies vary depending on the current stage. For example, on stage 1 the player can fight either a Rat or a Slime.
+Later stages have tougher monsters, and so on.
 
-Vad händer när hjälten vinner (belöning, nytt föremål) och när hjälten dör (spelet slut, eller sparas något)?
-Vinner man rundan finns det chans till item drop. (Vapen, rusting, potion.)
+## Goal
 
+The game has one final goal: defeat the boss.
+Example: 5 enemies with increasing difficulty, followed by the boss.
+
+## What a round looks like
+
+Pokémon-style: each turn the player picks an attack type, or chooses another action such as "use potion" or "switch weapon".
+Speed decides who attacks first. If speed is equal, the hero goes first.
+
+## Rewards and death
+
+After winning a fight there is a chance of an item drop (weapon, armour or potion).
+If the hero dies, the game is over and a new run starts from the beginning.
