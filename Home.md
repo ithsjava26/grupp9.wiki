@@ -1,15 +1,22 @@
 Fångdjupet - Game Design
 
-Tanken är att vi ska göra ett textbaserat RPG där spelaren befinner sig i en fängelsehåla och behöver ta sig ut.
+Spelet går ut på att man styr en hjälte som ska fighta sig fram till bossen. Besegrar hjälten bossen så är spelet över.
+Dör hjälten så är det också game over, börja om från början.
+Varje runda börjas med "base kit" så inga val kan göras i starten.
 
-Vi har inte bestämt exakt hur allt ska fungera än, men några idéer är:
+Användaren kan välja "path" mellan fights som ska ge illusionen av att man har ett val. Path 1/2 kan vara samma.
 
-- Spelaren ska kunna möta och slåss mot olika fiender.
-- Det ska finnas olika rum att utforska.
-- Man ska kunna hitta och använda föremål.
-- Spelaren ska ha HP och andra stats som påverkar striderna.
-- Det ska gå att spara och fortsätta spelet senare.
+Variation i monster beroende på vilken "stage" du är på. t.ex. på stage 1 kan du fighta antingen "Rat" eller "slime".
+stage 2 svårare monster etc..
 
-Vi behöver diskutera lite mer hur spelet ska börja, hur man tar sig vidare och vad som krävs för att vinna.
 
-Vi kan fylla på här efterhand när vi har kommit överens om fler detaljer.
+Vad är målet i spelet: besegra ett antal fiender, nå ett djup, eller en boss?
+Det finns ett slutmål, besegra en boss. Game over.
+t.ex. 5 enemies med stegrande svårhetsgrad och sedan boss.
+
+Hur ser en runda ut: hjälten möter en fiende, väljer Light, Normal eller Heavy, och sedan slår fienden tillbaka?
+Pokemon aktigt, man väljer sin attack alternativt typ "använd potion" eller byt vapen istället.
+Speed avgör vem som attackerar först.
+
+Vad händer när hjälten vinner (belöning, nytt föremål) och när hjälten dör (spelet slut, eller sparas något)?
+Vinner man rundan finns det chans till item drop. (Vapen, rusting, potion.)
